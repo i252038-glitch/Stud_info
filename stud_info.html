@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <head><b>"Student Information Table"</b></head>
+    <style>
+        table, th, td{
+            border: 1px solid black;
+        }
+    </style>
+    <table>
+        <tr>
+             <th>Student ID</th>
+             <th>Name</th>
+             <th>Age</th>
+             <th>Gender</th>
+             <th>Marks</th>
+             <th>City</th>
+        </tr>
+        <tr>
+             <th>2038</th>
+             <th>Muneba Siddique</th>
+             <th>18</th>
+             <th>Female</th>
+             <th>30</th>
+             <th>Karachi</th>
+                    </tr>
+        <tr>
+             <th>2049</th>
+             <th>Ahmed</th>
+             <th>19</th>
+             <th>Male</th>
+             <th>45</th>
+             <th>Islamabad</th>
+        </tr>
+         <tr>
+              <th>2119</th>
+              <th>Aiza</th>
+              <th>20</th>
+              <th>Female</th>
+              <th>36</th>
+              <th>Islamabad</th>
+        </tr>
+        <tr>
+            <th>2333</th>
+            <th>Amir</th>
+            <th>19</th>
+            <th>Male</th>
+            <th>30</th>
+            <th>Faisalabad</th>
+        </tr>
+         <tr>
+            <th>3466</th>
+            <th>Ayesha</th>
+            <th>17</th>
+            <th>Female</th>
+            <th>47</th>
+            <th>Karachi</th>
+        </tr>
+    </table>
+    <button onclick="showStudentInfo()">Show Student Info</button>
+<button onclick="showLabInfo()">Show Lab Info</button>
+<script>
+function showStudentInfo() {
+console.log("Displaying student information...");
+window.alert("This webpage displays student records in an HTML table.");
+}
+function showLabInfo() {
+console.log("Displaying lab information...");
+window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+}
+</script>
+</body>
+</html>
